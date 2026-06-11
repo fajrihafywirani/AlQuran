@@ -1,0 +1,13 @@
+@font-face {
+  font-family: "Uthmanic";
+  src: url("/fonts/UthmanTN_v2-0.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.arabic-text {
+  font-family: "Uthmanic", serif;
+  font-size: 24px;
+  direction: rtl;
+  text-align: right;
+}
